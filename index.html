@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="吃啥喵 - 微信小程序，扫码打开" />
+  <title>吃啥喵 · 微信小程序</title>
+  <style>
+    :root {
+      --bg: #fdfbf6;
+      --card: #ffffff;
+      --accent: #f7b733;
+      --text: #2b2b2b;
+      --muted: #6b6b6b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px 48px;
+    }
+    .card {
+      max-width: 420px;
+      width: 100%;
+      background: var(--card);
+      border-radius: 20px;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+      padding: 28px 24px 32px;
+      text-align: center;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+    .subtitle {
+      margin: 0 0 20px;
+      font-size: 0.95rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .qr-wrap {
+      margin: 0 auto 20px;
+      padding: 16px;
+      background: linear-gradient(145deg, #fff8eb, #fff);
+      border-radius: 16px;
+      border: 1px solid #f0e6d8;
+    }
+    .qr-wrap img {
+      display: block;
+      width: min(280px, 72vw);
+      height: auto;
+      margin: 0 auto;
+      border-radius: 8px;
+    }
+    .tip {
+      font-size: 0.88rem;
+      color: var(--muted);
+      line-height: 1.65;
+      text-align: left;
+      padding: 12px 14px;
+      background: #fff9f0;
+      border-radius: 12px;
+      border-left: 4px solid var(--accent);
+    }
+    .tip strong { color: var(--text); }
+    footer {
+      margin-top: 28px;
+      font-size: 0.75rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>吃啥喵</h1>
+    <p class="subtitle">微信小程序 · 扫码打开<br />解决「今天吃什么」的小助手</p>
+    <div class="qr-wrap">
+      <img src="./wechat-qrcode.jpg" alt="微信小程序二维码：请使用微信扫一扫" width="280" height="280" />
+    </div>
+    <div class="tip">
+      <strong>使用说明：</strong>请使用 <strong>微信</strong> 的「扫一扫」扫描上方二维码进入小程序。若在浏览器中打开本页，可长按二维码保存到相册，再在微信中识别图片。
+    </div>
+  </div>
+  <footer>吃啥喵 · 落地页</footer>
+</body>
+</html>
